@@ -85,7 +85,7 @@ Built a computer vision and kinematics pipeline for an offline, 60 FPS webcam-ba
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)]()
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)]()
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)]()
-[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)]()
+[![Librosa](https://img.shields.io/badge/Librosa-14284B?style=for-the-badge&logo=python&logoColor=white)]()
 
 **Machine Learning:** PyTorch, TensorFlow, Scikit-learn, XGBoost, Stable-Baselines3  
 **Audio & Data:** Librosa, SciPy, NumPy, Pandas  
